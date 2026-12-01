@@ -1,5 +1,5 @@
 {
-    "version": "1.65.1",
+    "version": "1.65.2",
     "description": "Playwright CLI — browser automation and end-to-end testing (codegen, test, screenshot, pdf, trace viewer). Installs the npm package 'playwright'; the command is 'playwright'.",
     "homepage": "https://playwright.dev",
     "license": "Apache-2.0",
@@ -9,8 +9,8 @@
         "Common commands: 'playwright codegen <url>' (record a script), 'playwright test' (run tests), 'playwright screenshot <url> <file>', 'playwright show-trace <trace.zip>'."
     ],
     "depends": "nodejs22-runtime",
-    "url": "https://registry.npmjs.org/playwright/-/playwright-1.65.1.tgz",
-    "hash": "e2ebec5abb40f511c7a4442e83042fd8a4e654c3367e120b76e94a61a8f91e01",
+    "url": "https://registry.npmjs.org/playwright/-/playwright-1.65.2.tgz",
+    "hash": "260eead18a57d0cfb65a2373b0cfd36a0f1ae2bdf40edbfd18c7d3db215cfe98",
     "extract_dir": "package",
     "pre_install": [
         "$runtime = \"$(Split-Path (Split-Path $dir -Parent) -Parent)\\nodejs22-runtime\\current\"",
