@@ -1,5 +1,5 @@
 {
-    "version": "0.19.2",
+    "version": "0.19.3",
     "description": "Paseo CLI - create, drive and monitor AI coding agents from the command line, backed by a local daemon. Installs the npm package '@getpaseo/cli'; the command is 'paseo'.",
     "homepage": "https://paseo.sh",
     "license": "Unknown",
@@ -11,8 +11,8 @@
         "Large install (~500 MB): the dependency tree bundles the Anthropic and OpenAI SDKs plus native modules (node-pty, sherpa-onnx). Those native modules are built against a Node ABI, so reinstall after the runtime moves to a new Node major."
     ],
     "depends": "nodejs22-runtime",
-    "url": "https://registry.npmjs.org/@getpaseo/cli/-/cli-0.19.2.tgz",
-    "hash": "907c6a4b0317d0e22bb272161ade7236b6ef9d77443ea22cad224ed35366fd8a",
+    "url": "https://registry.npmjs.org/@getpaseo/cli/-/cli-0.19.3.tgz",
+    "hash": "c590e146d7015465a22d20aa2e8f6994750912025dd1cbc7d84746f8d04d3e53",
     "extract_dir": "package",
     "pre_install": [
         "$runtime = \"$(Split-Path (Split-Path $dir -Parent) -Parent)\\nodejs22-runtime\\current\"",
