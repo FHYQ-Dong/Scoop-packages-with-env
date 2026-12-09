@@ -1,11 +1,11 @@
 {
-    "version": "1.0.0-rc.9",
+    "version": "1.0.0",
     "description": "Cloudflare's official command-line interface for the Cloudflare API and Workers projects",
     "homepage": "https://developers.cloudflare.com/cf/",
     "license": "MIT OR Apache-2.0",
     "depends": "nodejs22-runtime",
-    "url": "https://registry.npmjs.org/cf/-/cf-1.0.0-rc.9.tgz",
-    "hash": "bd4a6f4e8aeb4cd42ddbde5387bc94716d0649a591a6657070971a5b2fb454bb",
+    "url": "https://registry.npmjs.org/cf/-/cf-1.0.0.tgz",
+    "hash": "05ec9bdfff58e45071ad28f0687f98b20b6b10be8f086b12bcf5b093121372c7",
     "extract_dir": "package",
     "pre_install": [
         "$runtime = \"$(Split-Path (Split-Path $dir -Parent) -Parent)\\nodejs22-runtime\\current\"",
