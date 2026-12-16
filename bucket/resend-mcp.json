@@ -1,11 +1,11 @@
 {
-    "version": "2.37.1",
+    "version": "2.37.2",
     "description": "Resend MCP server - send email and manage domains, contacts, broadcasts and API keys through the Resend API (stdio and HTTP transports)",
     "homepage": "https://github.com/resend/resend-mcp",
     "license": "MIT",
     "depends": "nodejs22-runtime",
-    "url": "https://registry.npmjs.org/resend-mcp/-/resend-mcp-2.37.1.tgz",
-    "hash": "9b85e2657fa215a491b2129f0f5d47bb1a789a77dad047940aa163d57248da43",
+    "url": "https://registry.npmjs.org/resend-mcp/-/resend-mcp-2.37.2.tgz",
+    "hash": "72d12fa9e62884d8c2dc6419bf07a24edaa1ea2f2fd65bc28b97a4e46297363a",
     "extract_dir": "package",
     "pre_install": [
         "$runtime = \"$(Split-Path (Split-Path $dir -Parent) -Parent)\\nodejs22-runtime\\current\"",
