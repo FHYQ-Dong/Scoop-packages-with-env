@@ -1,11 +1,11 @@
 {
-    "version": "1.12.2",
+    "version": "1.13.1",
     "description": "The open agent skills ecosystem",
     "homepage": "https://www.npmjs.com/package/skills",
     "license": "MIT",
     "depends": "nodejs22-runtime",
-    "url": "https://registry.npmjs.org/skills/-/skills-1.12.2.tgz",
-    "hash": "36871b01fd75c733250bab6741e575e3afd9f19dbbb3c1cc398eaeff475e72ec",
+    "url": "https://registry.npmjs.org/skills/-/skills-1.13.1.tgz",
+    "hash": "b18818a543e48f9c6beb51e9417335cbefb2e4ba268bd7ceacf7fe0d3848a554",
     "extract_dir": "package",
     "pre_install": [
         "$runtime = \"$(Split-Path (Split-Path $dir -Parent) -Parent)\\nodejs22-runtime\\current\"",
